@@ -22,10 +22,11 @@ Ensure all features and fixes for this release are merged into `main` using [Con
 ```text
 feat: add gaussian splatting component support
 fix: correct physx API differences for Unity 6
+fix(deps): roll up the December dependency updates
 chore: update test dependencies
 ```
 
-> **Note:** Only `feat:`, `fix:`, and similar functional commits generate changelog entries and trigger version bumps. `chore:`, `docs:`, `ci:` etc. are usually excluded from the changelog or trigger smaller patch bumps depending on configuration.
+> **Note:** Only `feat:`, `fix:`, and similar functional commits generate changelog entries and trigger version bumps. `chore:`, `docs:`, `ci:` etc. are left out of the changelog and do not start a release on their own, so dependency updates the package ships with use `fix(deps):`, and `chore(deps):` is only for test or CI tooling (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ### 2. Merge the release-please PR
 
